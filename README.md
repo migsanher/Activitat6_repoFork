@@ -43,8 +43,8 @@ El mètode imprimirà el teu nom i una felicitació i desig per a l'Any Nou.
 #### AlumneFila1 PC2:
 
 
-#### AlumneFila1 PC3:
-
+Miguel AlumneFila1 PC3:
+Añadida mi felicitación al main habiendo hecho un fork y trabajdo luego con git desde mi terminal
 
 #### AlumneFila1 PC4:
 
